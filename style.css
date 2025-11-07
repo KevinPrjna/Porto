@@ -1,0 +1,130 @@
+body{
+    margin:0px;
+    padding:0px;
+    display:flex;
+    flex-direction:column;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    width:100%;
+}
+
+nav{
+    display:flex;
+    background-color:rgba(67, 136, 136, 0.849);
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+}
+
+nav ul li{
+    display:inline;
+}
+
+a{
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+}
+
+header{
+    display:flex;
+    background-color:blue;
+}
+
+header .profile{
+    width:450px;
+    height:200px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background-color:rgb(124, 72, 48);
+}
+
+header .profile img{
+    width:90%;
+    height:80%;
+    border-radius:20px;
+    object-fit:cover;
+    object-position: 10% 40%;
+}
+
+header .title{
+    width:100%;
+    background-color:rgba(182, 61, 61, 0.918);
+    color:white;
+    display:flex;
+    flex-direction: column;
+}
+
+.title .main, .title .sub{
+    display:flex;
+    margin-left:20px;
+}
+
+header .title .main p{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+header .title .main p span{
+    color: rgba(228, 162, 20, 0.712);
+}
+
+header .title .sub p{
+    font-size: 15px;
+    font-weight: normal;
+}
+
+section.main{
+    display:flex;
+    flex-direction: column;
+    background-color: beige;
+    width:100%;
+}
+
+section.main .post1{
+    display:flex;   
+}
+
+section.main .post1 img{
+    width: 40%;
+}
+
+section.main .post1 .exp{
+    width:60%;
+    display:flex;
+    flex-direction: column;
+}
+
+/* Setting Content */
+
+.post1 img{
+    width: 80%;
+    height: 80%;
+    object-fit: cover;
+    object-position: 10% 50%;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+section.main h1{
+    margin-left: 20px;
+}
+
+/* Setting Content */
+
+/* Setting Footer */
+footer{
+    width:100%;
+    height: fit-content; /* Sesuaikan tinggi dengan isi */
+    padding-top: 30px; /* Jarak dalem atas tambah */
+    padding-bottom: 30px; /* jarak dalem bawah tambah */
+    position: sticky; /* lengket, tidak kesana kemari */
+    bottom: 0; /* atur posisi dari bawah setinggi 0 */
+    background-color: black; /* latar hitam */
+    color: white; /* isinya putih */
+    display:flex; /* di penuhin kanan kiri */
+    justify-content: center; /* konten ketengahin sesuai alur */
+}
